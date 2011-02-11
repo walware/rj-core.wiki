@@ -1,1 +1,20 @@
-Welcome to the rj wiki!
+h2. Bundles / Plug-ins
+
+h4. @rj.data@ - RJ/R Data Model
+
+Interface and default implementation of the R data model of the RJ library.
+
+h4. @rj.server@ - RJ/R Server
+
+ * Interface of RJ/R servers. Server means not only network servers but more general serving an R engine.
+ * General classes for server implementations.
+ * IO implementation for data exchange.
+
+h4. @rj.remotetools@ - Remote Tools
+
+Additions for remote RJ/R servers.
+
+h4. @rj.rpkg@ - RJ/R Package
+
+ * Concrete Java-R binding and RJ/R server implementation based on JRI. Since 0.5.5 JRI is directly included.
+ * R functions for callbacks to the GUI
