@@ -1,8 +1,9 @@
 h2. Java Properties
 
-| @de.walware.rj.path@              | path to the RJ java libraries |
-| @de.walware.rj.rpkg.path@         | path to the RJ R package |
-| @de.walware.rj.verbose@           | @true@ for verbose output and logging |
+| Property                          | Component    | Description |
+| @de.walware.rj.path@              | RServi-Pool  | path to the RJ java libraries |
+| @de.walware.rj.rpkg.path@         | RServer      | path to the RJ R package |
+| @de.walware.rj.verbose@           | *            | @true@ for verbose output and logging |
 
 h2. Java Logger
 
