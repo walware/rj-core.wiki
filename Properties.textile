@@ -1,9 +1,13 @@
 h2. Java Properties
 
-| Property                          | Component    | Description |
-| @de.walware.rj.path@              | RServi-Pool  | path to the RJ java libraries |
-| @de.walware.rj.rpkg.path@         | RServer      | path to the RJ R package |
-| @de.walware.rj.verbose@           | *            | @true@ for verbose output and logging |
+| Property                          | Component    | Description | Default |
+| @de.walware.rj.path@              | RServi-Pool  | path to the RJ java libraries | |
+| @de.walware.rj.rpkg.path@         | RServer      | path to the RJ R package | first in the R library path |
+| @de.walware.rj.verbose@           | *            | @true@/@false@ for verbose output and logging | @false@ |
+| @de.walware.rj.rMainCStack_Size@  | RServer      | C stack size for R main thread 
+  (same as R arg @--max-cssize@) | @16M@ |
+| @de.walware.rj.rMainCStack_SetLimit@ | RServer   | @true@/@false@ to enable/disable R stack limit 
+  of R main thread in R | @true@ |
 
 h2. Java Logger
 
