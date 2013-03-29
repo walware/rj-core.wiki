@@ -18,3 +18,7 @@ h4. @rj.rpkg@ - RJ/R Package
 
  * Concrete Java-R binding and RJ/R server implementation based on JRI. Since 0.5.5 JRI is directly included.
  * R functions for callbacks to the GUI
+
+h4. @rj.server.gd@ - RJ/R GD Package
+
+ * R package with R graphic device for @rj.server@
